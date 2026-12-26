@@ -1,0 +1,7 @@
+[{"t":"Pegando um táxi","a":"Where to?","o":["Downtown, please.","I'm fine, thanks.","It's Monday."]},
+{"t":"Na loja","a":"Can I help you find anything?","o":["I'm just looking, thanks.","I'm twenty years old.","See you yesterday."]},
+{"t":"Pedindo comida","a":"For here or to go?","o":["To go, please.","By subway.","Not my size."]},
+{"t":"Informações","a":"Excuse me, where's the subway?","o":["Two blocks down, on your left.","About five dollars an hour.","Yes, I do."]},
+{"t":"Com um amigo","a":"Wanna hang out tonight?","o":["Sure, I'm down.","Keep the change.","It's on sale."]},
+{"t":"No trabalho","a":"Can you work overtime today?","o":["Sorry, I can't today.","No, it's a flat tire.","Turn right."]},
+{"t":"Carro enguiçado","a":"What happened to your car?","o":["It broke down.","It passed out.","It tried on."]}]
